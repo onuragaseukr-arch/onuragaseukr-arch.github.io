@@ -1,0 +1,18 @@
+12-25 10:10:06.817   132   132 I lowmemorykiller: lmkd data connection established
+12-25 10:10:06.865   132   132 I lowmemorykiller: Using psi monitors for memory pressure detection
+12-25 10:10:06.865   132   132 I lowmemorykiller: Properties reinitilized
+12-25 10:10:06.866  5233  5233 I lowmemorykiller: lmkd updated properties successfully
+12-25 10:10:06.866   132   132 I lowmemorykiller: lmkd data connection dropped
+12-25 10:10:06.866   132   132 I lowmemorykiller: closing lmkd data connection
+12-25 10:10:30.163   518  1970 I ActivityManager: Force stopping com.soncikis.zombiyolu appid=10192 user=0: from pid 5936
+12-25 10:10:30.179   518  1970 I ActivityManager: Killing 3360:com.soncikis.zombiyolu/u0a192 (adj 0): stop com.soncikis.zombiyolu due to from pid 5936
+12-25 10:10:30.182   518  1970 I ActivityManager: Killing 3587:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a192i0 (adj 0): isolated not needed
+12-25 10:10:30.183   518  1970 W ActivityTaskManager: Force removing ActivityRecord{151e8c9 u0 com.soncikis.zombiyolu/.MainActivity t8 f}}: app died, no saved state
+12-25 10:11:10.324   518  2197 I ActivityManager: Force stopping com.soncikis.zombiyolu appid=10192 user=0: from pid 6212
+12-25 10:11:10.326   518  2197 I ActivityManager: Killing 5999:com.soncikis.zombiyolu/u0a192 (adj 0): stop com.soncikis.zombiyolu due to from pid 6212
+12-25 10:11:10.327   518  2197 I ActivityManager: Killing 6030:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a192i1 (adj 0): isolated not needed
+12-25 10:11:10.327   518  2197 W ActivityTaskManager: Force removing ActivityRecord{8ba75ca u0 com.soncikis.zombiyolu/.MainActivity t9 f}}: app died, no saved state
+12-25 10:11:49.664   518  1941 I ActivityManager: Force stopping com.soncikis.zombiyolu appid=10192 user=0: from pid 6336
+12-25 10:11:49.665   518  1941 I ActivityManager: Killing 6227:com.soncikis.zombiyolu/u0a192 (adj 0): stop com.soncikis.zombiyolu due to from pid 6336
+12-25 10:11:49.665   518  1941 I ActivityManager: Killing 6255:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a192i2 (adj 0): isolated not needed
+12-25 10:11:49.666   518  1941 W ActivityTaskManager: Force removing ActivityRecord{88db4d1 u0 com.soncikis.zombiyolu/.MainActivity t10 f}}: app died, no saved state

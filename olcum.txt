@@ -1,0 +1,7 @@
+1-giris {"kare_sn":10.8,"giris":true,"durdu":false,"pencere":null,"oyna":[14,708,384,62],"ekran":[412,866,2.625],"dil":"en","kayit":0,"chrome":"Chrome/113","logo":"nopo"}
+2-geri-oyunda {"kare_sn":60.5,"giris":false,"durdu":true,"pencere":null,"oyna":[0,0,0,0],"ekran":[412,866,2.625],"dil":"en","kayit":964,"chrome":"Chrome/113","logo":"nopo"}
+3-geri-ikinci {"kare_sn":18.5,"giris":false,"durdu":false,"pencere":null,"oyna":[0,0,0,0],"ekran":[412,866,2.625],"dil":"en","kayit":964,"chrome":"Chrome/113","logo":"nopo"}
+4-arkaplandan-donus {"kare_sn":60.5,"giris":false,"durdu":true,"pencere":null,"oyna":[0,0,0,0],"ekran":[412,866,2.625],"dil":"en","kayit":991,"chrome":"Chrome/113","logo":"nopo"}
+5-internetsiz-1 {"kare_sn":9.8,"giris":true,"durdu":false,"pencere":null,"oyna":[14,708,384,62],"ekran":[412,866,2.625],"dil":"en","kayit":991,"chrome":"Chrome/113","logo":"nopo"}
+5-internetsiz-2 {"kare_sn":9.3,"giris":true,"durdu":false,"pencere":null,"oyna":[14,708,384,62],"ekran":[412,866,2.625],"dil":"en","kayit":991,"chrome":"Chrome/113","logo":"nopo"}
+5-internetsiz-3 {"kare_sn":10.3,"giris":true,"durdu":false,"pencere":null,"oyna":[14,708,384,62],"ekran":[412,866,2.625],"dil":"en","kayit":991,"chrome":"Chrome/113","logo":"nopo"}
