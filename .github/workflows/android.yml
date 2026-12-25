@@ -22,7 +22,7 @@ jobs:
           sudo chmod 666 /dev/kvm || true
       - uses: reactivecircus/android-emulator-runner@v2
         continue-on-error: true
-        with: { api-level: ${{ matrix.api }}, target: google_apis, arch: x86_64, profile: pixel_6, disable-animations: true, script: ./test.sh }
+        with: { api-level: '${{ matrix.api }}', target: google_apis, arch: x86_64, profile: pixel_6, disable-animations: true, script: ./test.sh }
       - run: |
           rm -f out/son-cikis-debug.apk
           cd out && git init -q -b android-build && git add -A
