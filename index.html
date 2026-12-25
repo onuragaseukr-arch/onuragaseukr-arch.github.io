@@ -962,7 +962,7 @@ window.claude?.hot?.snapshot?.(()=>real());
 if(window.claude?.hot?.ready)window.claude.hot.ready(boot);else boot(window.claude?.hot?.data);
 let dIP=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();dIP=e;$('ins').hidden=false});addEventListener('appinstalled',()=>{$('ins').hidden=true;dIP=null});
 $('ins').onclick=async()=>{if(!dIP)return;dIP.prompt();await dIP.userChoice;dIP=null;$('ins').hidden=true};
-if('serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+if('serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{}));
 /*TEST*/
 }
 </script></body></html>
