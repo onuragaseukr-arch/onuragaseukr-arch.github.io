@@ -1,0 +1,53 @@
+{
+ "id": "/",
+ "name": "Son Çıkış: Zombi Yolu",
+ "short_name": "Son Çıkış",
+ "description": "Zombilere karşı yolunu savun. Silahını geliştir, bossları devir.",
+ "lang": "tr",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#0c4da2",
+ "theme_color": "#0c4da2",
+ "categories": [
+  "games",
+  "action"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "ekran-1.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Giriş ekranı"
+  },
+  {
+   "src": "ekran-2.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Oyun"
+  }
+ ]
+}
