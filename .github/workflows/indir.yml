@@ -1,0 +1,18 @@
+name: Indirme linki denemesi
+on: { push: { branches: [android], paths: ['indir.txt'] } }
+permissions: { contents: write }
+jobs:
+  dene:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo chmod 666 /dev/kvm; mkdir out; B=$(awk '{print $1}' indir.txt)
+          for i in $(seq 1 30); do curl -sL -D out/baslik.txt -o son-cikis.apk https://onuragaseukr-arch.github.io/son-cikis.apk; sha256sum son-cikis.apk | grep -q $B && break; sleep 10; done
+          sha256sum son-cikis.apk > out/ozet.txt
+      - uses: reactivecircus/android-emulator-runner@v2
+        with: { api-level: 34, target: google_apis, arch: x86_64, profile: pixel_6, script: ./indir.sh }
+      - run: |
+          cd out && git init -q -b x && git add -A && git -c user.name=derleyici -c user.email=derleyici@users.noreply.github.com commit -qm deneme
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:android-indir
