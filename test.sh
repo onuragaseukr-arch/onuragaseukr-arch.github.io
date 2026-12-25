@@ -12,6 +12,7 @@ adb shell input tap $((W/2)) $((H*84/100)); sleep 7
 adb shell input swipe $((W/2)) $((H/2)) $((W*7/10)) $((H/2)) 800; sleep 2
 adb shell input keyevent 4; sleep 5; olc 2-geri-oyunda
 adb shell input keyevent 4; sleep 5; olc 3-geri-ikinci
+adb shell input keyevent 4; sleep 5
 adb shell input keyevent 3; sleep 4; adb shell am start -W -n $A; sleep 6; olc 4-arkaplandan-donus
 adb shell svc wifi disable; adb shell svc data disable
 for n in 1 2 3; do adb shell am force-stop $P; sleep 3; adb shell am start -W -n $A; sleep 30; olc 5-internetsiz-$n; done

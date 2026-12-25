@@ -113,8 +113,14 @@ public class MainActivity extends Activity {
     // Geri tuşu oyunun kendi geri düzenine gider: pencere kapatır veya oyunu duraklatır
     @Override
     public void onBackPressed() {
-        if (web.canGoBack()) web.goBack();
-        else super.onBackPressed();
+        String u = web.getUrl();
+        if (u != null && !u.contains("/index.html")) {
+            web.loadUrl("https://" + HOST + "/index.html");
+            return;
+        }
+        web.evaluateJavascript("!!(window.SC_BACK&&SC_BACK())", r -> {
+            if (!"true".equals(r)) moveTaskToBack(true);
+        });
     }
 
     @Override

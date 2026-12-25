@@ -960,7 +960,7 @@ function loop(t){requestAnimationFrame(loop);const raw=(t-lt)/1e3||0,dt=Math.min
 /* Eski Chrome (<123) yazı konturunu harfin üstüne çiziyor: gölgeyle kontur */
 if(+(/Chrome\/(\d+)/.exec(navigator.userAgent)||[,999])[1]<123)document.documentElement.classList.add('nopo');
 const boot=d=>{load(d);if(!S.dil){const n=(navigator.language||'en').slice(0,2).toLowerCase();S.dil=LANGS.some(l=>l[0]==n)?n:'en'}setLang(S.dil);look();tab=S.sec;icon();bar(true);menu();size();if(S.best>0&&can())page('gun');document.fonts?.load('20px "Lilita One"','Çığş').then(()=>{fit();draw()}).catch(()=>{});addEventListener('resize',size);requestAnimationFrame(loop);cloud();
- if(STORE){try{history.pushState({s:1},'');addEventListener('popstate',()=>{if(goBack())history.pushState({s:1},'');else history.back()});navigator.storage?.persist?.()}catch{}}};
+ if(STORE){window.SC_BACK=goBack;try{history.pushState({s:1},'');addEventListener('popstate',()=>{if(goBack())history.pushState({s:1},'');else history.back()});navigator.storage?.persist?.()}catch{}}};
 window.claude?.hot?.snapshot?.(()=>real());
 if(window.claude?.hot?.ready)window.claude.hot.ready(boot);else boot(window.claude?.hot?.data);
 let dIP=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();dIP=e;$('ins').hidden=false});addEventListener('appinstalled',()=>{$('ins').hidden=true;dIP=null});
